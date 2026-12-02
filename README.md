@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Banner" width="100%"/>
+<img src="assets/banner.svg?v=3" alt="Banner" width="100%"/>
 
 *Transformando dados dispersos em informação confiável para apoiar decisões.*
 
