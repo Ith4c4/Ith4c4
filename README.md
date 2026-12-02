@@ -4,9 +4,6 @@
 
 *Transformando dados dispersos em informação confiável para apoiar decisões.*
 
-<a href="https://linkedin.com/in/raphaelmatias"><img src="assets/linkedin.svg" alt="LinkedIn" width="44"/></a>&nbsp;&nbsp;
-<a href="mailto:rapharedepro@gmail.com"><img src="assets/gmail.svg" alt="E-mail" width="44"/></a>
-
 </div>
 
 # 🗝️ Um pouco sobre mim
