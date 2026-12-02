@@ -1,0 +1,29 @@
+name: Gerar grafico de contribuicoes animado
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          python .github/scripts/gerar_contribuicoes.py dist/contribuicoes.svg
+      - name: Commitar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist/contribuicoes.svg
+          git diff --staged --quiet || git commit -m "Atualiza grafico de contribuicoes"
+          git push
