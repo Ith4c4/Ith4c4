@@ -370,6 +370,7 @@
 <rect x="742" y="72" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="742" y="86" width="11" height="11" rx="2" fill="#5fd47e"><animate attributeName="fill" calcMode="discrete" dur="9.0s" repeatCount="indefinite" values="#5fd47e;#5fd47e;#d9ffe4;#5fd47e;#5fd47e" keyTimes="0;0.9013;0.9113;0.9413;1"/></rect>
 <rect x="742" y="100" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="742" y="114" width="11" height="11" rx="2" fill="#161b22"/>
 <g><animateTransform attributeName="transform" type="translate" dur="9.0s" repeatCount="indefinite" values="0 0;728 0;728 0" keyTimes="0;0.92;1"/>
 <rect x="18.5" y="38" width="2" height="100" fill="#3fae5a" opacity=".85"/>
 <rect x="6.5" y="38" width="12" height="100" fill="#3fae5a" opacity=".15"/></g>
