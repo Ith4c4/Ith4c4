@@ -1,14 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="372" viewBox="0 0 600 372" role="img" aria-label="Gosto de ver um projeto de dados funcionando de verdade, e às vezes isso pede mais umas horas e outro jeito de testar. Foi com essa mentalidade que montei o pipeline em Databricks com arquitetura Medalhão sobre dados abertos do ONS, a análise exploratória dos anúncios do Airbnb no Rio e o modelo LSTM de análise de sentimentos. Deixo o raciocínio escrito no código e no README, pra quem vier depois entender o que foi feito e por quê. Se algo não ficou claro, é só falar, que eu explico com calma. E se houver um commit chamado &quot;mais uma tentativa&quot;, provavelmente fui eu.">
-<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:19px;fill:#e6edf3}@media (prefers-color-scheme:light){text{fill:#1f2328}}</style>
-<text x="20" y="53">Gosto de ver um projeto de dados funcionando de</text>
-<text x="20" y="81">verdade, e às vezes isso pede mais umas horas e outro</text>
-<text x="20" y="109">jeito de testar. Foi com essa mentalidade que montei o</text>
-<text x="20" y="137">pipeline em Databricks com arquitetura Medalhão sobre</text>
-<text x="20" y="165">dados abertos do ONS, a análise exploratória dos</text>
-<text x="20" y="193">anúncios do Airbnb no Rio e o modelo LSTM de análise de</text>
-<text x="20" y="221">sentimentos. Deixo o raciocínio escrito no código e no</text>
-<text x="20" y="249">README, pra quem vier depois entender o que foi feito e</text>
-<text x="20" y="277">por quê. Se algo não ficou claro, é só falar, que eu explico</text>
-<text x="20" y="305">com calma. E se houver um commit chamado "mais uma</text>
-<text x="20" y="333">tentativa", provavelmente fui eu.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="482" height="352" viewBox="0 0 482 352" role="img" aria-label="Gosto de ver um projeto de dados funcionando de verdade, e às vezes isso pede mais umas horas e outro jeito de testar. Foi com essa mentalidade que montei o pipeline em Databricks com arquitetura Medalhão sobre dados abertos do ONS, a análise exploratória dos anúncios do Airbnb no Rio e o modelo LSTM de análise de sentimentos. Deixo o raciocínio escrito no código e no README, pra quem vier depois entender o que foi feito e por quê. Se algo não ficou claro, é só falar, que eu explico com calma. E se houver um commit chamado &quot;mais uma tentativa&quot;, provavelmente fui eu.">
+<style>text{font-family:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-size:18px;fill:#e6edf3}@media (prefers-color-scheme:light){text{fill:#1f2328}}</style>
+<text x="14" y="34">Gosto de ver um projeto de dados funcionando de</text>
+<text x="14" y="61">verdade, e às vezes isso pede mais umas horas e</text>
+<text x="14" y="88">outro jeito de testar. Foi com essa mentalidade que</text>
+<text x="14" y="115">montei o pipeline em Databricks com arquitetura</text>
+<text x="14" y="142">Medalhão sobre dados abertos do ONS, a análise</text>
+<text x="14" y="169">exploratória dos anúncios do Airbnb no Rio e o</text>
+<text x="14" y="196">modelo LSTM de análise de sentimentos. Deixo o</text>
+<text x="14" y="223">raciocínio escrito no código e no README, pra quem</text>
+<text x="14" y="250">vier depois entender o que foi feito e por quê. Se algo</text>
+<text x="14" y="277">não ficou claro, é só falar, que eu explico com calma.</text>
+<text x="14" y="304">E se houver um commit chamado "mais uma</text>
+<text x="14" y="331">tentativa", provavelmente fui eu.</text>
 </svg>
