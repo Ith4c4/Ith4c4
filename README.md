@@ -10,11 +10,7 @@
 
 <img align="right" src="assets/sobre.svg" alt="Arquivo: Raphael Montenário, Analista de TI, Rio de Janeiro" width="46%"/>
 
-Sou analista de TI no Rio de Janeiro, com atuação no setor elétrico (ONS), onde trabalho todos os dias com dados vindos de sistemas diferentes: cruzo bases, corrijo inconsistências e entrego relatórios e dashboards para apoiar a decisão.
-
-Concluí a pós-graduação em Ciência de Dados e Analytics (PUC-Rio), onde construí projetos de análise exploratória, engenharia de dados em nuvem e machine learning.
-
-Estou em transição para uma posição em Dados (Análise ou Engenharia), buscando me aprofundar cada vez mais na área.
+Gosto de ver um projeto de dados funcionando de verdade, e às vezes isso pede mais umas horas e outro jeito de testar. Foi com essa mentalidade que montei o pipeline em Databricks com arquitetura Medalhão sobre dados abertos do ONS, a análise exploratória dos anúncios do Airbnb no Rio e o modelo LSTM de análise de sentimentos. Deixo o raciocínio escrito no código e no README, pra quem vier depois entender o que foi feito e por quê. Se algo não ficou claro, é só falar, que eu explico com calma. E se houver um commit chamado "mais uma tentativa", provavelmente fui eu.
 
 <br clear="right"/>
 
