@@ -24,6 +24,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add dist/contribuicoes.svg
+          git add dist/contribuicoes.svg dist/mural.svg
           git diff --staged --quiet || git commit -m "Atualiza grafico de contribuicoes"
           git push
