@@ -1,6 +1,17 @@
 """Gera um SVG animado do grafico de contribuicoes: uma linha de varredura (estilo monitor cardiaco) passa pelas colunas e faz cada dia com atividade brilhar.
 Uso: GITHUB_TOKEN=... GITHUB_USER=Ith4c4 python gerar_contribuicoes.py saida.svg   (DEMO=1 usa dados de exemplo)"""
-import os, sys, json, random, urllib.request
+import os, sys, re, json, random, urllib.request
+
+def buscar_html(user):
+    """Le o mesmo grafico publico do perfil (inclui contribuicoes privadas quando a opcao esta ativa no perfil)."""
+    req = urllib.request.Request(f'https://github.com/users/{user}/contributions', headers={'User-Agent': 'Mozilla/5.0'})
+    h = urllib.request.urlopen(req).read().decode('utf8')
+    semanas = {}
+    for m in re.finditer(r'for="contribution-day-component-(\d+)-(\d+)"[^>]*>\s*(No|\d+) contributions? on', h):
+        d, w, n = int(m.group(1)), int(m.group(2)), m.group(3)
+        semanas.setdefault(w, []).append((d, 0 if n == 'No' else int(n)))
+    total = int(re.search(r'([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year', h).group(1).replace(',', ''))
+    return total, [sorted(semanas[w]) for w in sorted(semanas)]
 
 def buscar(user, token):
     q = 'query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{contributionCount weekday}}}}}}'
@@ -44,7 +55,17 @@ def svg(total, weeks):
     o.append(f'<rect x="{x0+cell/2-13}" y="{y0-6}" width="12" height="{7*step+2}" fill="#3fae5a" opacity=".15"/></g>')
     o.append('</svg>'); return '\n'.join(o)
 
+def dados():
+    if os.environ.get('DEMO'): return demo()
+    user = os.environ['GITHUB_USER']
+    try:
+        total, weeks = buscar_html(user)
+        if len(weeks) >= 50: return total, weeks
+    except Exception as e:
+        print('leitura do grafico publico falhou, usando a API:', e)
+    return buscar(user, os.environ['GITHUB_TOKEN'])
+
 if __name__ == '__main__':
     out = sys.argv[1]
-    total, weeks = demo() if os.environ.get('DEMO') else buscar(os.environ['GITHUB_USER'], os.environ['GITHUB_TOKEN'])
+    total, weeks = dados()
     open(out, 'w', encoding='utf8').write(svg(total, weeks))
