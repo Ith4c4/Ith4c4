@@ -38,7 +38,7 @@ Atendimento em ambientes corporativos, com Active Directory, Microsoft 365, Citr
 # 🩺 GitHub
 
 <p align="center">
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Ith4c4&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0b0b0d&title_color=a51a1a&text_color=c9c2b0&icon_color=3fae5a" alt="Stats"/>
+<img height="170" src="https://raw.githubusercontent.com/Ith4c4/Ith4c4/main/dist/mural.svg?v=1" alt="Estatisticas"/>
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ith4c4&layout=compact&langs_count=5&hide_border=true&bg_color=0b0b0d&title_color=a51a1a&text_color=c9c2b0" alt="Linguagens"/>
 </p>
 
