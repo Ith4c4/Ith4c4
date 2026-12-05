@@ -10,7 +10,7 @@
 
 <p>
 <img align="middle" src="assets/sobre_texto.svg?v=2" alt="Gosto de ver um projeto de dados funcionando de verdade, e às vezes isso pede mais umas horas e outro jeito de testar. Foi com essa mentalidade que montei o pipeline em Databricks com arquitetura Medalhão sobre dados abertos do ONS, a análise exploratória dos anúncios do Airbnb no Rio e o modelo LSTM de análise de sentimentos. Deixo o raciocínio escrito no código e no README, pra quem vier depois entender o que foi feito e por quê. Se algo não ficou claro, é só falar, que eu explico com calma. E se houver um commit chamado mais uma tentativa, provavelmente fui eu." width="56%"/>
-<img align="middle" src="assets/sobre.svg" alt="Arquivo: Raphael Montenário, Analista de TI, Rio de Janeiro" width="42%"/>
+<img align="middle" src="assets/sobre.svg?v=2" alt="Arquivo nº 001: Raphael Montenário, três casos de dados (Medalhão no Databricks, Airbnb Rio, LSTM), stack Python, SQL, PySpark e Pandas" width="42%"/>
 </p>
 
 # 📜 Formação
