@@ -8,11 +8,10 @@
 
 # 🗝️ Um pouco sobre mim
 
-<img align="right" src="assets/sobre.svg" alt="Arquivo: Raphael Montenário, Analista de TI, Rio de Janeiro" width="46%"/>
-
-Gosto de ver um projeto de dados funcionando de verdade, e às vezes isso pede mais umas horas e outro jeito de testar. Foi com essa mentalidade que montei o pipeline em Databricks com arquitetura Medalhão sobre dados abertos do ONS, a análise exploratória dos anúncios do Airbnb no Rio e o modelo LSTM de análise de sentimentos. Deixo o raciocínio escrito no código e no README, pra quem vier depois entender o que foi feito e por quê. Se algo não ficou claro, é só falar, que eu explico com calma. E se houver um commit chamado "mais uma tentativa", provavelmente fui eu.
-
-<br clear="right"/>
+<p>
+<img src="assets/sobre_texto.svg" alt="Gosto de ver um projeto de dados funcionando de verdade, e às vezes isso pede mais umas horas e outro jeito de testar. Foi com essa mentalidade que montei o pipeline em Databricks com arquitetura Medalhão sobre dados abertos do ONS, a análise exploratória dos anúncios do Airbnb no Rio e o modelo LSTM de análise de sentimentos. Deixo o raciocínio escrito no código e no README, pra quem vier depois entender o que foi feito e por quê. Se algo não ficou claro, é só falar, que eu explico com calma. E se houver um commit chamado mais uma tentativa, provavelmente fui eu." width="52%"/>
+<img src="assets/sobre.svg" alt="Arquivo: Raphael Montenário, Analista de TI, Rio de Janeiro" width="46%"/>
+</p>
 
 # 📜 Formação
 
@@ -74,6 +73,6 @@ Aberto a conversas sobre dados, análise e oportunidades na área.
 <a href="https://linkedin.com/in/raphaelmatias"><img src="assets/linkedin.svg" alt="LinkedIn" width="44"/></a>&nbsp;&nbsp;
 <a href="mailto:rapharedepro@gmail.com"><img src="assets/gmail.svg" alt="E-mail" width="44"/></a>
 
-<img src="https://raw.githubusercontent.com/Ith4c4/Ith4c4/main/dist/contribuicoes.svg?v=2" alt="Gráfico de contribuições no GitHub"/>
+<img src="https://raw.githubusercontent.com/Ith4c4/Ith4c4/main/dist/contribuicoes.svg?v=3" alt="Gráfico de contribuições no GitHub"/>
 
 </div>
