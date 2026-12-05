@@ -11,6 +11,6 @@
 <rect x="84" y="92" width="22" height="44" rx="2" fill="#3fae5a"/>
 <text x="95" y="86" font-size="10" fill="#c9c2b0" text-anchor="middle">96</text>
 <text x="95" y="153" font-size="10" fill="#8b949e" text-anchor="middle">nov</text>
-<rect x="116" y="102" width="22" height="34" rx="2" fill="#2f6e43"/>
+<rect x="116" y="93" width="22" height="43" rx="2" fill="#2f6e43"/>
 <text x="127" y="153" font-size="10" fill="#8b949e" text-anchor="middle">dez</text>
 </svg>
