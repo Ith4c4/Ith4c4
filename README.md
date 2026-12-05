@@ -38,8 +38,8 @@ Atendimento em ambientes corporativos, com Active Directory, Microsoft 365, Citr
 # 🩺 GitHub
 
 <p align="center">
-<img height="170" src="https://raw.githubusercontent.com/Ith4c4/Ith4c4/main/dist/mural.svg?v=1" alt="Estatisticas"/>
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ith4c4&layout=compact&langs_count=5&hide_border=true&bg_color=0b0b0d&title_color=a51a1a&text_color=c9c2b0" alt="Linguagens"/>
+<img align="top" height="170" src="https://raw.githubusercontent.com/Ith4c4/Ith4c4/main/dist/mural.svg?v=2" alt="Estatisticas"/>
+<img align="top" height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ith4c4&layout=compact&langs_count=5&hide_border=true&bg_color=0b0b0d&title_color=a51a1a&text_color=c9c2b0" alt="Linguagens"/>
 </p>
 
 # 🔦 Principais projetos (Pós-graduação PUC-Rio)
