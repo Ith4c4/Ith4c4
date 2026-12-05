@@ -56,18 +56,22 @@ def svg(total, weeks):
     o.append('</svg>'); return '\n'.join(o)
 
 def mural(total, weeks):
-    """Cartao de estatisticas com a mesma contagem do grafico."""
+    """Cartao de estatisticas (mesma contagem do grafico) com rank por contribuicoes em 12 meses."""
     dias = [c for w in weeks for _, c in w]
     ativos = sum(1 for c in dias if c); melhor = max(dias + [0]); seq = atual = 0
     for c in dias:
         atual = atual + 1 if c else 0; seq = max(seq, atual)
+    rank = next(r for lim, r in [(1500, 'S'), (800, 'A+'), (400, 'A'), (200, 'B+'), (100, 'B'), (50, 'C+'), (0, 'C')] if total >= lim)
     linhas = [('Contribuicoes (12 meses)', total), ('Dias com atividade', ativos), ('Maior sequencia (dias)', seq), ('Melhor dia', melhor)]
     o = ['<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" font-family="Courier New, Courier, monospace">',
          '<rect width="420" height="170" rx="6" fill="#0b0b0d"/>',
-         '<text x="20" y="32" font-size="16" fill="#a51a1a" letter-spacing="3">ESTATISTICAS</text>']
+         '<text x="20" y="32" font-size="16" fill="#a51a1a" letter-spacing="3">ESTATISTICAS</text>',
+         '<circle cx="342" cy="96" r="40" fill="none" stroke="#a51a1a" stroke-width="3"/>',
+         f'<text x="342" y="108" font-size="34" font-weight="bold" fill="#3fae5a" text-anchor="middle">{rank}</text>',
+         '<text x="342" y="32" font-size="12" fill="#8b949e" text-anchor="middle" letter-spacing="3">RANK</text>']
     for i, (k, v) in enumerate(linhas):
         y = 62 + i * 28
-        o.append(f'<text x="20" y="{y}" font-size="14" fill="#c9c2b0">{k}</text><text x="400" y="{y}" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">{v}</text>')
+        o.append(f'<text x="20" y="{y}" font-size="14" fill="#c9c2b0">{k}</text><text x="262" y="{y}" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">{v}</text>')
     o.append('</svg>'); return '\n'.join(o)
 
 def dados():
