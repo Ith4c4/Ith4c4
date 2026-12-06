@@ -4,8 +4,8 @@
 <circle cx="342" cy="96" r="40" fill="none" stroke="#a51a1a" stroke-width="3"/>
 <text x="342" y="108" font-size="34" font-weight="bold" fill="#3fae5a" text-anchor="middle">B+</text>
 <text x="342" y="32" font-size="12" fill="#8b949e" text-anchor="middle" letter-spacing="3">RANK</text>
-<text x="20" y="62" font-size="14" fill="#c9c2b0">Contribuicoes (12 meses)</text><text x="262" y="62" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">216</text>
-<text x="20" y="90" font-size="14" fill="#c9c2b0">Dias com atividade</text><text x="262" y="90" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">18</text>
-<text x="20" y="118" font-size="14" fill="#c9c2b0">Maior sequencia (dias)</text><text x="262" y="118" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">9</text>
-<text x="20" y="146" font-size="14" fill="#c9c2b0">Melhor dia</text><text x="262" y="146" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">32</text>
+<text x="20" y="62" font-size="14" fill="#c9c2b0">Contribuicoes (12 meses)</text><text x="262" y="62" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">241</text>
+<text x="20" y="90" font-size="14" fill="#c9c2b0">Dias com atividade</text><text x="262" y="90" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">19</text>
+<text x="20" y="118" font-size="14" fill="#c9c2b0">Maior sequencia (dias)</text><text x="262" y="118" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">10</text>
+<text x="20" y="146" font-size="14" fill="#c9c2b0">Melhor dia</text><text x="262" y="146" font-size="16" fill="#3fae5a" text-anchor="end" font-weight="bold">51</text>
 </svg>
