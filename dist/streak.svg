@@ -8,9 +8,9 @@
 <text x="31" y="153" font-size="10" fill="#8b949e" text-anchor="middle">set</text>
 <rect x="52" y="134" width="22" height="2" rx="2" fill="#2f6e43"/>
 <text x="63" y="153" font-size="10" fill="#8b949e" text-anchor="middle">out</text>
-<rect x="84" y="107" width="22" height="29" rx="2" fill="#2f6e43"/>
+<rect x="84" y="108" width="22" height="28" rx="2" fill="#2f6e43"/>
 <text x="95" y="153" font-size="10" fill="#8b949e" text-anchor="middle">nov</text>
 <rect x="116" y="92" width="22" height="44" rx="2" fill="#3fae5a"/>
-<text x="127" y="86" font-size="10" fill="#c9c2b0" text-anchor="middle">147</text>
+<text x="127" y="86" font-size="10" fill="#c9c2b0" text-anchor="middle">151</text>
 <text x="127" y="153" font-size="10" fill="#8b949e" text-anchor="middle">dez</text>
 </svg>
