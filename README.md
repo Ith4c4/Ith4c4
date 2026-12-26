@@ -42,7 +42,9 @@ Atendimento em ambientes corporativos, com Active Directory, Microsoft 365, Citr
 <img align="top" height="170" src="https://raw.githubusercontent.com/Ith4c4/Ith4c4/main/dist/streak.svg?v=1" alt="Sequencia e atividade por mes"/>
 </p>
 
-# 📊 Estudo de caso
+# 📊 Estudos de caso
+
+Projetos que faço por conta própria: escolho uma pergunta do dia a dia e respondo com dados públicos.
 
 <p>
 <a href="https://github.com/Ith4c4/Estudo_de_Caso---Concurso_X_CLT"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Ith4c4&repo=Estudo_de_Caso---Concurso_X_CLT&hide_border=true&bg_color=0b0b0d&title_color=a51a1a&text_color=c9c2b0&icon_color=3fae5a" alt="Estudo de caso: concurso ou CLT?"/></a>
@@ -50,7 +52,7 @@ Atendimento em ambientes corporativos, com Active Directory, Microsoft 365, Citr
 
 - ⚖️ **Concurso ou CLT?** Pipeline em **Databricks**, arquitetura **Medalhão (Bronze, Silver e Gold)** e esquema estrela, com quase 60 milhões de vínculos da RAIS 2025, painel e testes automatizados. No salário, o concurso ganha, mas só 13 de cada 100 servidores novos com faculdade estão no federal, que paga muito mais.
 
-# 🔦 Principais projetos (Pós-graduação PUC-Rio)
+# 🔦 Projetos da pós-graduação (PUC-Rio)
 
 <p>
 <a href="https://github.com/Ith4c4/Entrega-MVP---Engenharia-de-Dados"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Ith4c4&repo=Entrega-MVP---Engenharia-de-Dados&hide_border=true&bg_color=0b0b0d&title_color=a51a1a&text_color=c9c2b0&icon_color=3fae5a" alt="Engenharia de Dados"/></a>
